@@ -63,3 +63,9 @@ Revisar lacunas antes de aumentar a complexidade. Avaliar também retenção ap�
 - Git e GitHub: versionamento e documentação na prática.
 
 São metas, não garantias de domínio ou experiência profissional formal. A progressão depende das evidências de aprendizagem. O portfólio final deve utilizar apenas dados sintéticos e demonstrar competências efetivamente adquiridas.
+
+### Reforço de interpretação e lógica (a partir da Aula 5)
+
+Cada atividade seguirá, conforme a necessidade, oito etapas: 1) interpretar o enunciado; 2) explicar com palavras próprias; 3) identificar dados, variáveis e regras de negócio; 4) ordenar ações e decisões; 5) escrever pseudocódigo em português; 6) traduzir para Python; 7) testar cenários válidos, inválidos e limites; 8) resolver um novo problema sem orientação. Trabalhar uma etapa por vez, com feedback antes de avançar.
+
+Incluir leitura de código, previsão de saída, rastreamento de variáveis, identificação de blocos e exercícios de interpretação textual e lógica em situações profissionais. Reduzir a complexidade quando necessário e retomar conceitos após alguns dias. Avaliar compreensão e autonomia separadamente; não avançar apenas pela conclusão de exercícios. A calculadora web fica pausada até consolidar condicionais, comparação e ordem de execução. Preservar as metas de 16 semanas e 96 horas, reavaliando o prazo se necessário, sem aumentar a carga obrigatória.
