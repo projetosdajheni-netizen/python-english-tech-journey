@@ -15,4 +15,12 @@
   - Desafio final: quatro entradas float, reutilização de total e execução correta (3150.50 e 2969.75), sem novas orientações durante a entrega. Retenção futura e autonomia sem ajuda externa ainda precisam ser verificadas.
   - Conceitos: input, float, int, str, SyntaxError, TypeError, ValueError. Float usado para fins didáticos; Decimal será abordado posteriormente.
 
-Semanas 3 a 16 não iniciadas.
+
+- [ ] Aula 5 — condicionais, iniciada em 03/12/2026 (conteúdo antecipado da semana 3; em consolidação).
+  - Acertos: leitura inicial de if/else (10/10), previsão de cálculo anterior à validação (10/10), identificação de bloco e resultado em exemplo guiado (9/10). Regra de análise manual de compras corrigida após quatro tentativas; código final correto por inspeção, sem execução verificada (10/10 na entrega orientada).
+  - Desafio independente de estoque: 6,8/10 na primeira tentativa; comparação inadequada, cálculo antes da validação e If maiúsculo. Exercício de duas condições equivalentes: 2/4; comparações isoladas: 4/5. Explicou corretamente >= no exercício seguinte. Ainda confundiu instruções dentro e fora dos blocos.
+  - Observação pedagógica: a estudante relatou dificuldade de interpretação de textos e códigos. Há evidências de necessidade de reforço na tradução de regras de negócio, comparação de variáveis, indentação e sequência lógica. Não constitui diagnóstico; cansaço pode influenciar. Não há evidência suficiente de autonomia ou retenção para concluir a aula.
+  - Mini projeto Streamlit: ambiente local e calculadora funcionando conforme relatos e testes da estudante; campos, métricas, f-strings e validação de entradas negativas praticados. Bloqueio de desconto superior à remuneração total e publicação pendentes. Projeto pausado para reforçar fundamentos.
+  - Próxima atividade: rastrear a saída de um código curto com if/else e instrução fora dos blocos; seguir interpretação, explicação própria, dados e regras, sequência, pseudocódigo, Python, testes e desafio independente.
+
+Semanas 3 a 16 não iniciadas formalmente.
