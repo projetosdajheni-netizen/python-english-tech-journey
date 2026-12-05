@@ -42,7 +42,7 @@ Uma atividade por vez, com entrega da estudante e feedback antes de avançar. A 
 2. **Aplicar:** resolver um problema sem receber a solução pronta.
 3. **Transferir:** aplicar o conceito em um problema novo.
 
-Revisar lacunas antes de aumentar a complexidade. Avaliar também retenção após alguns dias. Em inglês, distinguir produção escrita, conversação, pronúncia e compreensão auditiva; não atribuir domínio oral sem avaliação correspondente.
+Revisar lacunas de forma proporcional à sua importância para o próximo conteúdo, sem exigir domínio completo para avançar. Avaliar também retenção após alguns dias. Em inglês, distinguir produção escrita, conversação, pronúncia e compreensão auditiva; não atribuir domínio oral sem avaliação correspondente.
 
 ### Avaliações por módulo
 
@@ -64,8 +64,18 @@ Revisar lacunas antes de aumentar a complexidade. Avaliar também retenção ap�
 
 São metas, não garantias de domínio ou experiência profissional formal. A progressão depende das evidências de aprendizagem. O portfólio final deve utilizar apenas dados sintéticos e demonstrar competências efetivamente adquiridas.
 
-### Reforço de interpretação e lógica (a partir da Aula 5)
+### Imersão e aprendizagem em espiral (a partir de 04/12/2026)
 
-Cada atividade seguirá, conforme a necessidade, oito etapas: 1) interpretar o enunciado; 2) explicar com palavras próprias; 3) identificar dados, variáveis e regras de negócio; 4) ordenar ações e decisões; 5) escrever pseudocódigo em português; 6) traduzir para Python; 7) testar cenários válidos, inválidos e limites; 8) resolver um novo problema sem orientação. Trabalhar uma etapa por vez, com feedback antes de avançar.
+Priorizar exposição a novos assuntos e profundidade progressiva, preservando as 16 semanas, 96 horas, distribuição semanal, projetos e objetivos profissionais. Uma atividade por vez, sem transformar cada erro em uma nova sequência obrigatória.
 
-Incluir leitura de código, previsão de saída, rastreamento de variáveis, identificação de blocos e exercícios de interpretação textual e lógica em situações profissionais. Reduzir a complexidade quando necessário e retomar conceitos após alguns dias. Avaliar compreensão e autonomia separadamente; não avançar apenas pela conclusão de exercícios. A calculadora web fica pausada até consolidar condicionais, comparação e ordem de execução. Preservar as metas de 16 semanas e 96 horas, reavaliando o prazo se necessário, sem aumentar a carga obrigatória.
+| Dificuldade | Ação |
+|---|---|
+| Leve: sintaxe, escrita e formatação | Corrigir, explicar e avançar. |
+| Moderada: interpretação, comparação e aplicação | Até dois exercícios de reforço e avançar, registrando lacunas. |
+| Crítica: conceito indispensável ao próximo assunto | Explicação direcionada e avaliação da necessidade de reforço adicional. |
+
+Sessão de referência de 60 minutos: 15 min de imersão teórica, 15 min de prática guiada, 20 min de desafio individual e 10 min de feedback e revisão. Adaptar à disciplina e ao tempo disponível, dentro das 6 horas semanais.
+
+Referências pedagógicas de avanço: 90–100% avançar normalmente; 70–89% avançar com revisão posterior; 50–69% reforço breve e nova avaliação; abaixo de 50% reavaliar a abordagem. Não são critérios rígidos de domínio. Avaliar por aula, não por cada pequena tentativa; distinguir desempenho guiado, autonomia e retenção.
+
+Retomar variáveis, operações, condicionais, indentação e ordem de execução em laços, funções, listas, dicionários, análise de dados e APIs. Usar interpretação, explicação própria, identificação de dados e regras, sequência, pseudocódigo, Python, testes e desafio independente como recursos flexíveis, não como oito etapas obrigatórias para cada exercício. Revisões semanais recuperam lacunas sem bloquear toda a trilha. A calculadora web permanece com validação e publicação pendentes, podendo ser retomada em prática programada, sem exigir domínio perfeito de condicionais.
