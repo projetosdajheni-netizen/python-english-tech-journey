@@ -17,6 +17,7 @@
 
 
 - [x] Aula 5 — condicionais, estudada entre 03 e 04/12/2026 (conteúdo antecipado da semana 3; em consolidação, sem domínio comprovado).
+  - [Material da aula](modulo-01-fundamentos/semana-02/aula-05.md) · [Exemplos orientados](modulo-01-fundamentos/semana-02/aula-05-condicionais.py).
   - Acertos: leitura inicial de if/else (10/10), previsão de cálculo anterior à validação (10/10), identificação de bloco e resultado em exemplo guiado (9/10). Regra de análise manual de compras corrigida após quatro tentativas; código final correto por inspeção, sem execução verificada (10/10 na entrega orientada).
   - Desafio independente de estoque: 6,8/10 na primeira tentativa; comparação inadequada, cálculo antes da validação e If maiúsculo. Exercício de duas condições equivalentes: 2/4; comparações isoladas: 4/5. Explicou corretamente >= no exercício seguinte. Ainda confundiu instruções dentro e fora dos blocos.
   - Observação pedagógica: a estudante relatou dificuldade de interpretação de textos e códigos. Há evidências de necessidade de reforço na tradução de regras de negócio, comparação de variáveis, indentação e sequência lógica. Não constitui diagnóstico; cansaço pode influenciar. Não há evidência suficiente de autonomia ou retenção para considerar o conteúdo dominado.
