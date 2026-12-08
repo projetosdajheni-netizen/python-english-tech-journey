@@ -30,6 +30,8 @@ Jornada prática de aprendizagem de Python, inglês técnico, análise de dados,
 
 - [x] [Aula 4 — Input e conversão de dados](modulo-01-fundamentos/semana-02/aula-04-transacoes.py) · [Desafio final](modulo-01-fundamentos/semana-02/desafio-04-remuneracao.py)
 
+- [x] [Aula 6 — English for Tech e entrevista profissional](english/semana-02/aula-06.md) (parte escrita)
+
 O projeto final utilizará apenas dados sintéticos. As atividades futuras serão registradas conforme sua conclusão.
 
 **EN:** The final project will use synthetic data only. Progress is recorded as activities are completed.
