@@ -25,4 +25,12 @@
   - Avaliação da aula: conteúdo estudado, aplicação parcialmente demonstrada com orientação; autonomia e retenção pendentes. Sem nota global numérica atribuída nesta sessão. Revisar comparação, indentação, ordem de execução e tradução de requisitos em exercícios futuros.
   - Ajuste metodológico acordado em 04/12: avançar com aprendizagem em espiral, filtro de dificuldades, reforço proporcional e avaliação por aula. Não exigir perfeição nem acumular atividades indefinidamente. Próxima sessão: retomar o cronograma semanal, incluindo inglês e projeto, e revisar condicionais em contextos posteriores.
 
-Semanas 3 a 16 não iniciadas formalmente.
+## Semana 3 — 07 a 13/12/2026
+
+- [x] [Aula 6 — English for Tech](english/semana-02/aula-06.md) — 07/12/2026, recuperação do conteúdo da semana 2.
+  - Avaliação pedagógica escrita: 8,5/10. Interpretação com alternativas: 4/4. Traduções, vocabulário profissional, números e cinco perguntas de entrevista praticados.
+  - Produziu respostas compreensíveis sobre experiência, motivação, competências, projeto Python e objetivos profissionais, com vocabulário de apoio e correções orientadas.
+  - Revisar preposições, estrutura de frases, tempos verbais, artigos e ortografia. Pronúncia, compreensão auditiva, fluência oral e retenção pendentes.
+  - Próxima aula: operadores lógicos and, or, not e regras de negócio em Python.
+
+Semanas 4 a 16 não iniciadas formalmente.
