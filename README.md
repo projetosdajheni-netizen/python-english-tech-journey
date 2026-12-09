@@ -35,6 +35,8 @@ Jornada prática de aprendizagem de Python, inglês técnico, análise de dados,
 
 - [x] [Aula 7 — Operadores lógicos e booleanos](modulo-01-fundamentos/semana-03/aula-07.md) · [Exercícios e desafio](modulo-01-fundamentos/semana-03/aula-07-operadores-logicos.py)
 
+- [x] [Aula 8 — English for Tech: regras de negócio e decisões](english/semana-03/aula-08.md) (parte escrita)
+
 O projeto final utilizará apenas dados sintéticos. As atividades futuras serão registradas conforme sua conclusão.
 
 **EN:** The final project will use synthetic data only. Progress is recorded as activities are completed.
