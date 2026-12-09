@@ -34,4 +34,11 @@
   - Revisar preposições, estrutura de frases, tempos verbais, artigos e ortografia. Pronúncia, compreensão auditiva, fluência oral e retenção pendentes.
   - Próxima aula: operadores lógicos and, or, not e regras de negócio em Python.
 
+- [x] [Aula 7 — Operadores lógicos e booleanos](modulo-01-fundamentos/semana-03/aula-07.md) — 08/12/2026.
+  - [Exercícios e desafio corrigidos](modulo-01-fundamentos/semana-03/aula-07-operadores-logicos.py).
+  - Interpretação de regras: 4/4; reforço de booleanos: 4/4. Aplicou and, or e not com correções orientadas.
+  - Desafio final: identificou variáveis, limites e operadores; corrigiu sintaxe após feedback. Cinco testes relatados, todos compatíveis com os resultados esperados; sem execução independente pelo tutor.
+  - Nota pedagógica estimada: 8,8/10. Revisar sintaxe, autonomia e retenção. Aula concluída, sem domínio autônomo comprovado.
+  - Próxima aula: English for Tech — explicando regras de negócio e decisões.
+
 Semanas 4 a 16 não iniciadas formalmente.
