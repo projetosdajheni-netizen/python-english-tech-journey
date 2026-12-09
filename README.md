@@ -33,6 +33,8 @@ Jornada prática de aprendizagem de Python, inglês técnico, análise de dados,
 - [x] [Aula 5 — Condicionais em Python](modulo-01-fundamentos/semana-02/aula-05.md) · [Exemplos orientados](modulo-01-fundamentos/semana-02/aula-05-condicionais.py) (estudada, em consolidação)
 - [x] [Aula 6 — English for Tech e entrevista profissional](english/semana-02/aula-06.md) (parte escrita)
 
+- [x] [Aula 7 — Operadores lógicos e booleanos](modulo-01-fundamentos/semana-03/aula-07.md) · [Exercícios e desafio](modulo-01-fundamentos/semana-03/aula-07-operadores-logicos.py)
+
 O projeto final utilizará apenas dados sintéticos. As atividades futuras serão registradas conforme sua conclusão.
 
 **EN:** The final project will use synthetic data only. Progress is recorded as activities are completed.
