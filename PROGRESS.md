@@ -41,4 +41,10 @@
   - Nota pedagógica estimada: 8,8/10. Revisar sintaxe, autonomia e retenção. Aula concluída, sem domínio autônomo comprovado.
   - Próxima aula: English for Tech — explicando regras de negócio e decisões.
 
+- [x] [Aula 8 — English for Tech: Business Rules and Decision Making](english/semana-03/aula-08.md) — 09/12/2026.
+  - Avaliação pedagógica escrita estimada: 8,5/10. Vocabulário com alternativas: 4/4; condicionais: 9,2/10 com apoio; desafio técnico parcial: 8,1/10.
+  - Praticou if, otherwise, must, negação, vocabulário de fraude e explicação de código. Produziu respostas profissionais com apoio lexical e correções orientadas.
+  - Revisar leitura de números, interpretação de perguntas, artigos, preposições e precisão entre bloqueio e análise manual. Pronúncia, compreensão auditiva, fluência oral e retenção não avaliadas.
+  - Próxima aula: prática integrada e projeto.
+
 Semanas 4 a 16 não iniciadas formalmente.
