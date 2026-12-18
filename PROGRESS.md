@@ -48,3 +48,11 @@
   - Próxima aula: prática integrada e projeto.
 
 Semanas 4 a 16 não iniciadas formalmente.
+
+
+## Recesso temporário — dezembro de 2026
+- Status: jornada em pausa durante o período de feriados, a pedido da estudante.
+- Data de retorno: ainda não definida.
+- Cronograma: prazos atuais mantidos apenas como histórico; serão replanejados quando a estudante retornar, considerando o progresso real, a disponibilidade e a carga horária sustentável.
+- Próxima etapa: revisar o que foi estudado, identificar conteúdos que precisam de reforço e propor novas datas para as 16 semanas antes de retomar as aulas.
+- A pausa não representa abandono nem conclusão automática de aulas ou atividades. Nenhum conteúdo pendente será marcado como concluído por causa do recesso.
